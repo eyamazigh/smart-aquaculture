@@ -62,9 +62,3 @@ baseline in `../COAP+OSCORE+EDHOC/`.
    (what the cloud received), `mqtt_resource_usage.csv` (CPU/RAM sampled
    during the run), and `mqtt_handshake_log.csv` (standalone TLS handshake
    timing) — these are the numbers to compare against the CoAP baseline.
-
-## Note on `BROKER_HOST`
-
-Both scripts connect to `"localhost"` (not `127.0.0.1`) because the
-server cert's SAN is issued for that hostname — keep it that way unless
-you regenerate the cert with a different SAN.
