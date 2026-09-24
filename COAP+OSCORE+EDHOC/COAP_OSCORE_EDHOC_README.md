@@ -56,7 +56,7 @@ pip install "aiocoap[oscore]" psutil
    Produces `calibration_normalized_log.csv` with N_t/A_t/M_t/D_t/R_t
    across labeled scenarios — use it to sanity-check the thresholds
    already set in `gateway.py` (`theta1=0.167`, `theta2=0.476`).
-4. **Start the cloud Digital Twin** in one terminal:
+4. **Start the cloud process** in one terminal:
    ```
    python cloud_dt.py
    ```
@@ -74,18 +74,3 @@ pip install "aiocoap[oscore]" psutil
    ```
    streamlit run app.py -- --data-dir .
    ```
-   Point `--data-dir` at whichever folder holds the log CSVs you want to
-   visualize (this folder for the CoAP run, or `../MQTT+TLS1.3` for the
-   MQTT run). Log in with `farmer` / `farmer123` or `engineer` /
-   `engineer123` — these demo accounts are auto-seeded into
-   `aquasmart_users.db` on first run.
-
-   ⚠️ Those default credentials are for local testing only — change them
-   (or seed different ones in `db.py`) before sharing the dashboard
-   outside your own machine.
-
-## Sanity check before your first run
-
-`cloud_dt.py` will refuse to start unless `edhoc_contexts/t.cosekey`,
-`t_pub.cbor`, and `g_pub.cbor` exist — always run
-`setup_edhoc_context.py` first.
