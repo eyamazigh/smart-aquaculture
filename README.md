@@ -44,8 +44,7 @@ Each folder has its own `README.md` with exact run instructions.
 - Python 3.10+ (aiocoap's EDHOC support requires it)
 - A Mosquitto MQTT broker binary on your PATH (only needed for the MQTT
   baseline) — `apt install mosquitto` / `brew install mosquitto`
-- Arduino IDE or PlatformIO + an ESP32 board (only needed to actually
-  flash the TinyML model)
+- Arduino IDE or PlatformIO 
 
 See each subfolder's README for the exact `pip install` commands — the
 two baselines pull in different dependencies.
