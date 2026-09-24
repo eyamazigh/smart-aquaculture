@@ -1,0 +1,43 @@
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# --- PlatformIO / Arduino build artifacts (TinyML/) ---
+.pio/
+.pioenvs/
+.piolibdeps/
+*.o
+*.elf
+*.bin
+*.map
+
+# --- Secrets & generated key material -- NEVER commit these ---
+COAP+OSCORE+EDHOC/edhoc_contexts/
+MQTT+TLS1.3/ca.key
+MQTT+TLS1.3/ca.crt
+MQTT+TLS1.3/server.key
+MQTT+TLS1.3/server.crt
+COAP+OSCORE+EDHOC/aquasmart_users.db
+
+# --- Runtime-generated logs & results (regenerate by running the scripts) ---
+COAP+OSCORE+EDHOC/gateway_log.csv
+COAP+OSCORE+EDHOC/resource_usage_log.csv
+COAP+OSCORE+EDHOC/security_context_log.csv
+COAP+OSCORE+EDHOC/security_context_log_config.csv
+COAP+OSCORE+EDHOC/calibration_normalized_log.csv
+COAP+OSCORE+EDHOC/cloud_dt_log.csv
+COAP+OSCORE+EDHOC/cloud_dt_rekey_log.csv
+MQTT+TLS1.3/mqtt_gateway_log.csv
+MQTT+TLS1.3/mqtt_resource_usage.csv
+MQTT+TLS1.3/mqtt_handshake_log.csv
+MQTT+TLS1.3/mqtt_cloud_dt_log.csv
+*.log
